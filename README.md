@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PlanB (PlanBuyR)
+
+![PlanB Logo](public/logo.png)
+
+## Description
+
+**PlanB (PlanBuyR)** is a modern platform to buy and manage digital subscription plans at discounted rates. Discover, compare, and purchase plans for popular brands and services, all in one place.
+
+---
+
+## Screenshots
+
+### Featured Plans
+![Featured Plans](screenshots/featured-plans.png)
+
+### Browse by Category
+![Browse by Category](screenshots/browse-by-category.png)
+
+---
+
+## Features
+
+- Browse and purchase digital subscription plans for top brands
+- Filter and explore plans by category
+- Modern, responsive UI with carousel and category browsing
+- Secure authentication and user management
+- Admin dashboard for managing plans, categories, banners, and posts
+
+---
 
 ## Getting Started
 
-First, run the development server:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yourusername/planbuyr.git
+   cd planbuyr
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## Folder Structure
+
+```
+src/
+  app/           # Next.js app directory (pages, layouts, admin, user, etc.)
+  components/    # Reusable React components
+  config/        # Configuration files (e.g., Firebase)
+  hooks/         # Custom React hooks
+  lib/           # Library utilities (e.g., axios, firebase)
+  redux/         # Redux store and slices
+  utils/         # Utility functions
+public/          # Static assets (images, icons, etc.)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js** (App Router)
+- **React**
+- **Redux Toolkit**
+- **Firebase** (Authentication, Messaging)
+- **TypeScript**
+- **CSS Modules / Custom CSS**
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Contributing
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is licensed under the MIT License.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+> **Note:**
+> - Place your screenshots in a `screenshots/` folder at the root of the project for local preview.
+> - Update the repository URL in the Getting Started section if needed.
